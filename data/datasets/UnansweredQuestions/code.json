@@ -1,0 +1,12 @@
+{
+  "rag_questions": [
+    {
+      "question_id": "q7",
+      "question": "How is remaining equipment credit calculated?"
+    },
+    {
+      "question_id": "q8",
+      "question": "When is someone eligible for training?"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "rag_questions": [
+    {
+      "question_id": "q7",
+      "question": "How is remaining equipment credit calculated?",
+      "answer": "return max(0, 350 - spent)",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/benefits.py",
+          "first_character_index": 158,
+          "last_character_index": 184
+        }
+      ]
+    },
+    {
+      "question_id": "q8",
+      "question": "When is someone eligible for training?",
+      "answer": "return months_employed >= 3",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/benefits.py",
+          "first_character_index": 307,
+          "last_character_index": 334
+        }
+      ]
+    }
+  ]
+}

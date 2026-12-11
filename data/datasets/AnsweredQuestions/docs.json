@@ -1,0 +1,76 @@
+{
+  "rag_questions": [
+    {
+      "question_id": "q1",
+      "question": "How much is the home office allowance?",
+      "answer": "Employees may expense up to 350 credits per calendar year for home office equipment.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 24,
+          "last_character_index": 108
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "question": "How many remote work days are allowed?",
+      "answer": "Employees may work remotely up to three days per week with manager approval.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 178,
+          "last_character_index": 254
+        }
+      ]
+    },
+    {
+      "question_id": "q3",
+      "question": "Who approves international travel?",
+      "answer": "International trips require written approval from the department lead before booking.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 354,
+          "last_character_index": 439
+        }
+      ]
+    },
+    {
+      "question_id": "q4",
+      "question": "When do I submit vacation requests?",
+      "answer": "Submit vacation requests in the leave portal at least ten business days before departure.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 461,
+          "last_character_index": 550
+        }
+      ]
+    },
+    {
+      "question_id": "q5",
+      "question": "What is the learning budget?",
+      "answer": "Each employee has 600 credits per year for courses and books.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 603,
+          "last_character_index": 664
+        }
+      ]
+    },
+    {
+      "question_id": "q6",
+      "question": "Where should I report lost devices?",
+      "answer": "Report lost devices to the service desk within one hour of discovery.",
+      "sources": [
+        {
+          "file_path": "data/raw/handbook/work.md",
+          "first_character_index": 751,
+          "last_character_index": 820
+        }
+      ]
+    }
+  ]
+}

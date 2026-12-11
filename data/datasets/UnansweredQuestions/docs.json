@@ -1,0 +1,28 @@
+{
+  "rag_questions": [
+    {
+      "question_id": "q1",
+      "question": "How much is the home office allowance?"
+    },
+    {
+      "question_id": "q2",
+      "question": "How many remote work days are allowed?"
+    },
+    {
+      "question_id": "q3",
+      "question": "Who approves international travel?"
+    },
+    {
+      "question_id": "q4",
+      "question": "When do I submit vacation requests?"
+    },
+    {
+      "question_id": "q5",
+      "question": "What is the learning budget?"
+    },
+    {
+      "question_id": "q6",
+      "question": "Where should I report lost devices?"
+    }
+  ]
+}

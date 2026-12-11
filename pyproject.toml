@@ -1,0 +1,11 @@
+[project]
+name = "policy-rag"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["fire>=0.7", "pydantic>=2.10,<3", "tqdm>=4.66"]
+
+[dependency-groups]
+dev = ["pytest>=8", "flake8>=7", "mypy>=1.13", "types-tqdm"]
+
+[tool.mypy]
+exclude = ["data/", ".venv/"]
